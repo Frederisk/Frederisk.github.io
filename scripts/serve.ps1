@@ -327,7 +327,7 @@ if ($joinedArgs -notmatch '(^|\s)--host(\s|=|$)') {
 if ($joinedArgs -notmatch '(^|\s)--port(\s|=|$)') {
     $serveArgs += @('--port', '4000')
 }
-if ($joinedArgs -notmatch '(^|\s)--(no-)?livereload(\s|=|$)') {
+if ($joinedArgs -notmatch '(^|\s)--livereload(\s|=|$)') {
     $serveArgs += '--livereload'
 }
 if ($JekyllArgs.Count -gt 0) {
