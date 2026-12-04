@@ -2,3 +2,18 @@
 remote_theme: Frederisk/Midnight-Enhanced
 plugins:
   - jekyll-remote-theme
+
+# Files and folders that must not be published.
+# Note: setting exclude here replaces Jekyll's default exclusion list,
+# so the defaults are repeated below.
+exclude:
+  - scripts/
+  - vendor/
+  - .bundle/
+  - node_modules/
+  - Gemfile
+  - Gemfile.lock
+  - gemfiles/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .jekyll-metadata
